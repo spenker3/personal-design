@@ -1,5 +1,5 @@
 ---
-name: design
+name: personal-design
 description: The user's personal design language. Monochrome, {{sans}} with {{mono}}, nearly square corners, 1px lines instead of shadows, gray for structure, color only for meaning, and the inverted block (fg and bg swapped) as the one signal for the current, chosen or primary thing. Includes the house style for interface text. Use whenever building, restyling or reviewing any interface or visual output for the user's own projects, such as web pages and apps, React components, HTML artifacts, native GUIs (GPUI, Qt/QML), TUIs, charts, diagrams, dashboards and docs sites, and whenever writing the labels, buttons, errors and other text inside them. Skip it when a project already follows a different design system or brand.
 ---
 

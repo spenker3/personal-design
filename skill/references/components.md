@@ -1,12 +1,12 @@
 # Components
 
-<!-- Generated from https://github.com/spenker3/design by `npm run skill`. Edit the repo, not this file. -->
+<!-- Generated from https://github.com/spenker3/personal-design by `npm run skill`. Edit the repo, not this file. -->
 
 Every component class and the rules for using it, in four families: controls, navigation, content, and overlays (including floating chrome).
 
 ## Classes
 
-Each file's header, from [`src/design/`](https://github.com/spenker3/design/tree/main/src/design). Read the file itself for exact values before porting a component.
+Each file's header, from [`src/design/`](https://github.com/spenker3/personal-design/tree/main/src/design). Read the file itself for exact values before porting a component.
 
 ### controls.css
 
@@ -174,7 +174,7 @@ Transient layers take an fg border, and chrome that stays on screen takes the st
 
 ## React wrappers
 
-Only where behavior is needed; everything else is plain HTML with classes. In [`src/components/`](https://github.com/spenker3/design/tree/main/src/components).
+Only where behavior is needed; everything else is plain HTML with classes. In [`src/components/`](https://github.com/spenker3/personal-design/tree/main/src/components).
 
 ### Choice.tsx
 

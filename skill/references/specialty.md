@@ -1,12 +1,12 @@
 # Specialty
 
-<!-- Generated from https://github.com/spenker3/design by `npm run skill`. Edit the repo, not this file. -->
+<!-- Generated from https://github.com/spenker3/personal-design by `npm run skill`. Edit the repo, not this file. -->
 
 Documents (prose, code, figures, math, papers) and charts and graphs (line, scatter and small charts, note graphs, node editors, Mermaid diagrams).
 
 ## Classes
 
-Each file's header, from [`src/design/`](https://github.com/spenker3/design/tree/main/src/design). Read the file itself for exact values before porting a component.
+Each file's header, from [`src/design/`](https://github.com/spenker3/personal-design/tree/main/src/design). Read the file itself for exact values before porting a component.
 
 ### documents.css
 
@@ -107,7 +107,7 @@ Color only tells series or groups apart.
 
 ## React wrappers
 
-Only where behavior is needed; everything else is plain HTML with classes. In [`src/components/`](https://github.com/spenker3/design/tree/main/src/components).
+Only where behavior is needed; everything else is plain HTML with classes. In [`src/components/`](https://github.com/spenker3/personal-design/tree/main/src/components).
 
 ### Diagram.tsx
 

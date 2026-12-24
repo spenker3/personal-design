@@ -49,7 +49,7 @@ Then write semantic HTML with the classes. Components read their state from ARIA
 `skill/` is a Claude Code skill. Link it into your skills folder so every project picks it up:
 
 ```sh
-ln -s "$PWD/skill" ~/.claude/skills/design
+ln -s "$PWD/skill" ~/.claude/skills/personal-design
 ```
 
 Everything in `skill/` is generated, so edit the sources instead:
