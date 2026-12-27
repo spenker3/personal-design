@@ -1,6 +1,6 @@
 ---
 name: personal-design
-description: The user's personal design language. Monochrome, Helvetica with Geist Mono, nearly square corners, 1px lines instead of shadows, gray for structure, color only for meaning, and the inverted block (fg and bg swapped) as the one signal for the current, chosen or primary thing. Includes the house style for interface text. Use whenever building, restyling or reviewing any interface or visual output for the user's own projects, such as web pages and apps, React components, HTML artifacts, native GUIs (GPUI, Qt/QML), TUIs, charts, diagrams, dashboards and docs sites, and whenever writing the labels, buttons, errors and other text inside them. Skip it when a project already follows a different design system or brand.
+description: The user's personal design language. Monochrome, Helvetica with Geist Mono, nearly square corners, 1px lines instead of shadows, gray for structure, color only for meaning, and the inverted block (fg and bg swapped) as the one signal for the current, chosen or primary thing. Includes the house style for interface text. Use only when the user asks for it by name ("personal-design", "my design language", "my design system"). Never load it on your own for interface, chart or artifact work, even in the user's own projects.
 ---
 
 <!-- Generated from https://github.com/spenker3/personal-design/blob/main/src/design/skill.md by `npm run skill`. Edit that file, not this one. -->
